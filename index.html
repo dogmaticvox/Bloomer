@@ -15,6 +15,42 @@
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
 
+  <!-- BACKLINE banner: this tool is now part of BACKLINE (backline.garryhall.me).
+       Hidden for 14 days when closed. Remove this block to take it away. -->
+  <style>
+    .backline-move { position: relative; z-index: 5; display: flex; align-items: stretch; gap: 0;
+      margin: 8px 12px 0; border: 1px solid rgba(0, 240, 255, 0.45); border-radius: 12px;
+      background: linear-gradient(90deg, rgba(0, 240, 255, 0.12), rgba(255, 45, 149, 0.10)), #0f1524;
+      box-shadow: 0 0 14px rgba(0, 240, 255, 0.18); font-family: inherit; }
+    .backline-move[hidden] { display: none; }
+    .backline-move a { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      min-height: 44px; padding: 8px 12px; color: #e6f1ff; text-decoration: none;
+      font-size: 11px; letter-spacing: 0.12em; line-height: 1.4; }
+    .backline-move b { color: #00f0ff; font-weight: 700; text-shadow: 0 0 8px rgba(0, 240, 255, 0.6); }
+    .backline-move .bm-go { flex-shrink: 0; color: #00f0ff; letter-spacing: 0.18em; }
+    .backline-move button { flex-shrink: 0; width: 44px; border: 0; border-left: 1px solid rgba(0, 240, 255, 0.25);
+      background: none; color: #7d8aa5; font: inherit; font-size: 18px; cursor: pointer; }
+  </style>
+  <div class="backline-move" id="backline-move" role="note">
+    <a href="https://dogmaticvox.github.io/backline/tools/bloomer/" target="_blank" rel="noopener">
+      <span>BLOOMER now lives in <b>BACKLINE</b>, with all the tools in one app</span>
+      <span class="bm-go" aria-hidden="true">OPEN →</span>
+    </a>
+    <button type="button" aria-label="Hide for now">×</button>
+  </div>
+  <script>
+    (function () {
+      var KEY = 'backline-move-hidden-until';
+      var el = document.getElementById('backline-move');
+      try { if (Number(localStorage.getItem(KEY)) > Date.now()) el.hidden = true; } catch (e) {}
+      el.querySelector('button').addEventListener('click', function () {
+        el.hidden = true;
+        try { localStorage.setItem(KEY, String(Date.now() + 14 * 864e5)); } catch (e) {}
+      });
+    })();
+  </script>
+
+
   <header class="app-header">
     <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
       <defs>
