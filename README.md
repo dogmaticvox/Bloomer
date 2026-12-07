@@ -1,5 +1,11 @@
 # Bloomer
 
+> **Now part of BACKLINE.** This tool also lives in BACKLINE, one app with all of
+> Garry's music tools: https://dogmaticvox.github.io/backline/tools/bloomer/ (moving to
+> backline.garryhall.me). This standalone app keeps working. Its page shows a
+> banner linking there, which can be closed for 14 days. To remove it, delete the
+> `backline-move` block in `index.html`.
+
 A neon, installable PWA for sketching chord progressions — everything runs on your
 device, nothing is uploaded. Inspired by the Telepathic Instruments Orchid: a
 single-octave root keyboard, combinable chord-type and modifier buttons, a voicing
